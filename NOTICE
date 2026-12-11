@@ -1,0 +1,9 @@
+YADA-AGENT
+Copyright 2026 Kyle Cox (Kshot3000)
+
+This project is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+No upstream code is vendored in this repository. It is an independent
+client that talks to the public HTTP API of the YadaCoin node
+(pdxwebdev/yadacoin); endpoint names in docs/API_SURFACE.md describe that
+public interface. YadaCoin names belong to their respective owners.
